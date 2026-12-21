@@ -302,15 +302,15 @@ ${SUDO} apt install -y "${packages_install[@]}"
 
 cat <<EOF >rust-toolchain.toml
 [toolchain]
-channel="1.94.0"
+channel="1.95.0"
 targets = [ "${CARGO_BUILD_TARGET:-$(rustc -vV 2>/dev/null | awk '/^host/ { print $2 }')}" ]
 EOF
 
 cd "${SOURCES}"
 
-PROXMOX_BACKUP_VER="4.2.16-2"
-PROXMOX_BACKUP_GIT="317a12f5f4e1d57dfeaffcc036442f3e84e82b53"
-PROXMOX_GIT="1879d69c11312364be4bec403f37c6cdaee56abd"
+PROXMOX_BACKUP_VER="4.2.16-3"
+PROXMOX_BACKUP_GIT="3658e48486c8f1d3a811c8c7b14f3815714758b9"
+PROXMOX_GIT="d3875b944530d567d7a214345a7af3d246a62f7e"
 PATHPATTERNS_GIT="42e5e96e30297da878a4d4b3a7fa52b65c1be0ab" # 1.0.0-1
 PXAR_GIT="091a8a382d0d6fc71025351fb35c51b1f3b0074d"         # 1.0.1-1
 PROXMOX_FUSE_GIT="258788a3d66f7a77040a480170fff9890d4939aa" # 3.0.0-1
